@@ -10,6 +10,7 @@
 
 | № | Пост | Статус |
 |---|---|---|
+| 000 | [Пост-знакомство](serials/kofi-posle-priema/posts/000-post-znakomstvo.md) | Готов к публикации |
 | 001 | [Лавочка у калитки](serials/kofi-posle-priema/posts/001-lavochka-u-kalitki.md) | Черновик |
 | 002 | [Рамка для первой фотографии](serials/kofi-posle-priema/posts/002-ramka-dlya-fotografii.md) | Черновик |
 | 003 | [Дорога вдоль реки](serials/kofi-posle-priema/posts/003-doroga-vdol-reki.md) | Черновик |
